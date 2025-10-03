@@ -1,0 +1,13 @@
+[book]
+authors = ["Noe3"]
+language = "en"
+src = "src"
+title = "Protocol documentation"
+
+[output.html]
+default-theme = "ayu"
+preferred-dark-theme = "ayu"
+theme-choice = false
+additional-css = ["theme/custom.css"]
+theme-toggle = false
+mathjax-support = true

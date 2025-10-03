@@ -1,0 +1,5 @@
+forge-std-1.9.7/=dependencies/forge-std-1.9.7/
+@chainlink/contracts-ccip/contracts/=dependencies/chainlink-ccip/chains/evm/contracts/
+@openzeppelin/contracts/=dependencies/openzeppelin-contracts/contracts/
+@openzeppelin/contracts-upgradeable/=dependencies/openzeppelin-contracts-upgradeable/contracts/
+@chainlink/local/=dependencies/chainlink-local/
